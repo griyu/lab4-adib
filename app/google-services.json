@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407853177425",
+    "project_id": "lab4-adib-c33fa",
+    "storage_bucket": "lab4-adib-c33fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407853177425:android:396fa9f3ba7771a8657670",
+        "android_client_info": {
+          "package_name": "com.example.lab4_adib"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfMh7WfhxhnTeStCyXBUPmQKkbqCsNci4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
